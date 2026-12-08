@@ -1,0 +1,15 @@
+<resources>
+    <color name="purple">#6750A4</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/purple</item>
+        <item name="android:statusBarColor">@color/purple</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+    <style name="GameButton" parent="@android:style/Widget.Material.Button">
+        <item name="android:background">@drawable/game_button</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">44dp</item>
+    </style>
+</resources>
